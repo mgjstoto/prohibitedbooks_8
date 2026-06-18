@@ -36,10 +36,10 @@
 		 .bleft2{width: 26%; position: absolute;  display: block; top: 29.6%; left: 17.5%}
 		 .bleft3{width: 29%; position: absolute;  display: block; top: 45%; left: 15.5%}
 		 .bleft4{width: 25%; position: absolute;  display: block; top: 42.8%; left: 17.5%}
-		 .b1{width: 12%; position: absolute;  display: block; top: 65%; left: 92.5%}
-		 .b2{width: 12%; position: absolute;  display: block; top: 72%; left: 92.5%}
-		 .b3{width: 12%; position: absolute;  display: block; top: 79%; left: 92.5%}
-		 .b4{width: 5%; position: absolute;  display: block; top: 12%; left: 12.5%}
+		 .b1{width: 12%; position: absolute;  display: block; top: 65%; left: 92.5%;z-index: 50; cursor: pointer;}
+		 .b2{width: 12%; position: absolute;  display: block; top: 72%; left: 92.5%;z-index: 50; cursor: pointer;}
+		 .b3{width: 12%; position: absolute;  display: block; top: 79%; left: 92.5%;z-index: 50; cursor: pointer;}
+		 .b4{width: 5%; position: absolute;  display: block; top: 12%; left: 12.5%;z-index: 50; cursor: pointer;}
 		   
     	.img-wrap .tooltip{
         position: fixed;      
@@ -73,12 +73,11 @@
 	 		<img src="img10.png"class="tooltip" id="tooltip2">
 	 		<img src="img11.png"class="tooltip" id="tooltip3">
 	 		<img src="img12.png"class="tooltip" id="tooltip4">
-	 	    <img src="img17.png" class="b1" id="btn1">
+            <img src="img17.png" class="b1" id="btn1">
             <img src="img18.png" class="b2" id="btn2">
             <img src="img19.png" class="b3" id="btn3">
-            <img src="img20.png" class="b4" id="btn4">				
-
-	 	</div> 
+            <img src="img20.png" class="b4" id="btn4">			
+        </div>
 	</div>
 	<script>
     
@@ -87,6 +86,7 @@
         { trigger: 'trigger2', tooltip: 'tooltip2', link: 'https://mgjstoto.github.io/prohibitedbooks_9/'},  
         { trigger: 'trigger3', tooltip: 'tooltip3', link: 'https://mgjstoto.github.io/prohibitedbooks_10/' },
         { trigger: 'trigger4', tooltip: 'tooltip4', link: 'https://mgjstoto.github.io/prohibitedbooks_6/' },
+
     ];
 
     pairs.forEach(({ trigger, tooltip, link }) => {
@@ -111,18 +111,18 @@
         }
     });
 
-     document.getElementById('btn1').addEventListener('click', () => {
-	    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_2/';
-	});
-	document.getElementById('btn2').addEventListener('click', () => {
-	    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_11/';
-	});
-	document.getElementById('btn3').addEventListener('click', () => {
-	    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_11/';
-	});
-		document.getElementById('btn4').addEventListener('click', () => {
-	    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_1/';
-	});
+document.getElementById('btn1').addEventListener('click', () => {
+    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_2/';
+});
+document.getElementById('btn2').addEventListener('click', () => {
+    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_11/';
+});
+document.getElementById('btn3').addEventListener('click', () => {
+    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_11/';
+});
+document.getElementById('btn4').addEventListener('click', () => {
+    window.location.href = 'https://mgjstoto.github.io/prohibitedbooks_1/';
+});
 </script>
 </section>
 
